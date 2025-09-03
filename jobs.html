@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Netflix Jobs</title>
+    <link rel="stylesheet" href="css/jobs.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <!-- header -->
+    <section id="header">
+      <header>
+        <div class="navbar">
+          <div class="logo">
+            <img src="logo.png" alt="logo" />
+            <h4>JOBS</h4>
+          </div>
+          <ul class="links">
+            <li><a href="#">TEAMS</a></li>
+            <li><a href="#">LOCATIONS</a></li>
+            <li class="dropdown">
+              <a href="#">EMERGING TALENT</a>
+              <ul class="dropdown-menu">
+                <li><a href="#">New Grads</a></li>
+                <li><a href="#">Interns</a></li>
+              </ul>
+            </li>
+            <li class="dropdown">
+              <a href="#">WEARENETFLİX</a>
+              <ul class="dropdown-menu">
+                <li><a href="#">Netflix Culture Memo</a></li>
+                <li><a href="#">Work Life Philosophy</a></li>
+                <li><a href="#">Inclusion & Diversity</a></li>
+                <li><a href="#">Video</a></li>
+                <li><a href="#">Podcast</a></li>
+                <li><a href="#">Blog</a></li>
+              </ul>
+            </li>
+          </ul>
+
+          <a href="" class="action-button" id="search">
+            <i class="fa-solid fa-magnifying-glass"></i>Search Jobs</a
+          >
+        </div>
+      </header>
+      <div class="hero">
+        <video autoplay loop muted>
+          <source
+            src="24-081_NetflixJobsiteBanner_Final_H264_16x9_No_Audio__4_.mp4"
+            type="video/mp4"
+          />
+        </video>
+        <div class="content">
+          <div class="container">
+            <h1>
+              A great workplace combines exceptional colleagues and hard
+              problems.
+            </h1>
+            <input
+              type="text"
+              placeholder="Search jobs by keywords "
+              required
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- cards -->
+    <section id="cards" class="flex-columns">
+      <div class="row">
+        <div class="column">
+          <div class="column-1">
+            <h2>The Best Work of Our Lives</h2>
+            <p>
+              At Netflix, we aspire to entertain the world, thrilling audiences
+              everywhere. To do that, we’ve developed an unusual company culture
+              focused on excellence, creating an environment where our talented
+              people can thrive.
+            </p>
+            <a href="#" class="btn">Read About Our Culture</a>
+          </div>
+        </div>
+        <div class="column">
+          <div class="column-2">
+            <img src="1.png" alt="Netflix Team Photo" />
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="cards" class="flex-columns">
+      <div class="row">
+        <div class="column">
+          <div class="column-2">
+            <img src="Web-7925.jpg" alt="Netflix Team Photo" />
+          </div>
+        </div>
+        <div class="column">
+          <div class="column-1" style="background-color: black">
+            <h2 style="color: #fff">
+              Streaming entertainment. Global original content. Product
+              personalization.
+            </h2>
+            <p style="color: #fff">
+              Our first original series debuted in 2013. Over the following
+              decades, Streaming TV will replace linear, and we hope to keep
+              leading by offering an amazing entertainment experience.
+            </p>
+            <a href="#" class="btn">See What's Next</a>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- Tech Blog Section -->
+    <section class="tech-blog">
+      <div class="container">
+        <h4 class="section-title">TECH BLOG</h4>
+        <h2 class="blog-title">Netflix’s Distributed Counter Abstraction</h2>
+        <p class="authors">
+          By: Rajiv Shringi, Oleksii Tkachuk, Kartik Sathyanarayanan
+        </p>
+        <h3 class="introduction">Introduction</h3>
+        <p class="description">
+          In our previous blog post, we introduced
+          <a href="#" class="highlight-link">Netflix’s TimeSeries Abstraction</a
+          >, a distributed service designed to store and query...
+        </p>
+        <a href="#" class="btn read-more">READ MORE</a>
+      </div>
+    </section>
+    <!-- Footer Section -->
+    <footer class="footer">
+      <div class="footer-container">
+        <div class="logo">NETFLIX <span>JOBS</span></div>
+        <div class="social-icons">
+          <a href="#"><i class="fa fa-facebook"></i></a>
+          <a href="#"><i class="fa fa-twitter"></i></a>
+          <a href="#"><i class="fa fa-instagram"></i></a>
+          <a href="#"><i class="fa fa-youtube"></i></a>
+          <a href="#"><i class="fa fa-linkedin"></i></a>
+          <a href="#"><i class="fa fa-tiktok"></i></a>
+        </div>
+        <ul class="footer-links">
+          <li><a href="#">About Us</a></li>
+          <li><a href="#">Privacy</a></li>
+          <li><a href="#">Cookie Preferences</a></li>
+          <li><a href="#">Help Center</a></li>
+        </ul>
+      </div>
+    </footer>
+    <!-- Contact Form Section -->
+    <section class="contact">
+      <div class="container">
+        <h2>Work With Netflix</h2>
+        <p>
+          We’d love to hear from you! Fill out the form below and we’ll get back
+          to you as soon as possible.
+        </p>
+        <form id="contact-form">
+          <div class="form-group">
+            <label for="name">Name</label>
+            <input
+              type="text"
+              id="name"
+              name="name"
+              placeholder="Enter your name"
+              required
+            />
+            <small class="error-message">Name is required.</small>
+          </div>
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input
+              type="email"
+              id="email"
+              name="email"
+              placeholder="Enter your email"
+              required
+            />
+            <small class="error-message"
+              >Please enter a valid email address.</small
+            >
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea
+              id="message"
+              name="message"
+              placeholder="Enter your message"
+              rows="5"
+              required
+            ></textarea>
+            <small class="error-message">Message cannot be empty.</small>
+          </div>
+          <button type="submit" class="btn submit-btn">Submit</button>
+        </form>
+      </div>
+    </section>
+
+    <script
+      src="https://kit.fontawesome.com/ce810b3b3e.js"
+      crossorigin="anonymous"
+    ></script>
+    <script src="jobs.js"></script>
+  </body>
+</html>

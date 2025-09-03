@@ -1,0 +1,505 @@
+/* Global Settings */
+* {
+  margin: 0px;
+  padding: 0px;
+  box-sizing: border-box;
+}
+body {
+  background: var(--black);
+  color: var(--white);
+  font-family: "Roboto", sans-serif;
+}
+
+/* Header Section */
+.header {
+  width: 100%;
+  height: 100vh;
+  background-image: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)),
+    url(background.jpg);
+  background-size: cover;
+  background-position: center;
+  padding: 10px 8%;
+  position: relative;
+}
+nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 0;
+}
+.logo {
+  width: 150px;
+  cursor: pointer;
+}
+nav button,
+nav a {
+  border: 0;
+  outline: 0;
+  background: var(--red);
+  color: var(--white);
+  padding: 7px 20px;
+  font-size: 12px;
+  border-radius: 4px;
+  margin-left: 10px;
+  cursor: pointer;
+  text-decoration: none;
+}
+.langueage-btn {
+  color: var(--white);
+  display: inline-flex;
+  align-self: center;
+  background: transparent;
+  border: 1px solid #fff;
+  padding: 7px 10px;
+  border-radius: 15px;
+}
+.langueage-btn img {
+  width: 10px;
+  margin-left: 10px;
+  margin-right: 5px;
+  margin-top: 5px;
+}
+.header-content {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+  margin-top: 65px;
+}
+.header-content h1 {
+  font-size: 60px;
+  line-height: 70px;
+  font-weight: 600;
+  max-width: 650px;
+  margin-bottom: 15px;
+}
+.header-content h3 {
+  font-weight: 400;
+  margin-bottom: 30px;
+}
+.signup {
+  display: flex;
+  max-width: 600px;
+  margin: 0 auto;
+  margin-top: 20px;
+}
+.signup input {
+  flex: 0 1 60%;
+  padding: 15px;
+  font-size: 16px;
+  border: 1px solid var(--graywhite);
+  border-radius: 5px;
+  outline: none;
+  background-color: var(--gray);
+  color: var(--white);
+  margin-right: 10px;
+  box-sizing: border-box;
+}
+.signup button {
+  flex: 0 1 40%;
+  background-color: #e50914;
+  color: white;
+  font-size: 28px;
+  font-weight: bold;
+  border: 0;
+  border-radius: 5px;
+  cursor: pointer;
+  padding: 15px 30px;
+  box-sizing: border-box;
+  transition: background-color 0.2s ease;
+}
+.signup button:hover {
+  background-color: var(--red);
+}
+.signup input:focus {
+  border-color: var(--white);
+}
+
+/* Trend-Contents Slider Styling */
+.trend-contents {
+  padding: 10px 12%;
+}
+.slider-container {
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  margin: 0 auto;
+}
+.trend-roll {
+  display: flex;
+  transition: transform 0.5s ease-in-out;
+}
+.trend {
+  flex: 0 0 calc(100% / 6);
+  padding: 5px;
+}
+.trend img {
+  display: block;
+  width: 100%;
+  border-radius: 10px;
+}
+.slider-btn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background-color: rgba(0, 0, 0, 0.7);
+  color: white;
+  border: none;
+  font-size: 24px;
+  padding: 10px;
+  cursor: pointer;
+  z-index: 2;
+}
+.left-btn {
+  left: 10px;
+}
+.right-btn {
+  right: 10px;
+}
+
+/* Reasons Section */
+.more-reasons {
+  padding: 10px 12%;
+}
+.more-reasons p {
+  font-size: 18px;
+  font-weight: 400;
+  text-shadow: 0px 2px 5px rgba(0, 0, 0, 0.7);
+}
+.more-reasons i {
+  font-size: 1.5em;
+  position: relative;
+  top: 60%;
+  left: 85%;
+}
+.more-reasons h2 {
+  font-size: 36px;
+  font-weight: 500;
+  margin-bottom: 5px;
+  color: var(--white);
+  text-align: left;
+}
+.more-reasons .reasons {
+  flex-wrap: wrap;
+  align-items: flex-start;
+  padding: 10px 0;
+  display: flex;
+}
+.more-reasons .reason {
+  flex-basis: 23%;
+  flex-grow: 1;
+  margin: 5px;
+  height: 10em;
+  background: linear-gradient(to bottom, rgb(23, 22, 22), rgb(15, 15, 15));
+  padding: 15px;
+  border-radius: 15px;
+}
+
+/* FAQ Section */
+.faq {
+  padding: 10px 12%;
+  text-align: center;
+  font-size: 24px;
+}
+.faq h2 {
+  text-align: left;
+  font-weight: 500;
+  font-size: 40px;
+}
+/* Genel Accordion Stili */
+/* Genel Accordion Stili */
+.accordion {
+  width: 100%;
+  max-width: 100%;
+}
+
+.accordion li {
+  list-style: none;
+  margin: 10px 0;
+  width: 100%; /* Tam genişlik */
+  overflow: hidden; /* Fazlalıklar tamamen gizlenir */
+}
+
+.accordion li label {
+  font-size: 18px;
+  padding: 15px;
+  background: var(--gray);
+  display: block;
+  cursor: pointer;
+  position: relative;
+  word-wrap: break-word; /* Uzun kelimeler kırılır */
+}
+
+.accordion li label::after {
+  content: "+";
+  font-size: 28px;
+  position: absolute;
+  right: 15px;
+  transition: transform 0.3s ease;
+}
+
+.accordion .content {
+  background: var(--gray);
+  font-size: 16px;
+  line-height: 1.5;
+  padding: 0 15px; /* Başlangıçta padding kaldırılır */
+  max-height: 0; /* Başlangıçta tamamen kapalı */
+  overflow: hidden; /* Fazlalık tamamen gizlenir */
+  transition: max-height 0.3s ease, padding 0.3s ease; /* Geçiş efekti */
+  word-break: break-word; /* Uzun içerikler taşmaz */
+}
+
+.accordion input[type="radio"] {
+  display: none; /* Radyo düğmeleri gizlenir */
+}
+
+/* Kapalı Durum */
+.accordion input[type="radio"]:not(:checked) + label + .content {
+  max-height: 0; /* Gizli içerik */
+  padding: 0 15px; /* Kapalı durumdayken padding sıfır */
+}
+
+/* Açık Durum */
+.accordion input[type="radio"]:checked + label + .content {
+  max-height: 600px; /* Açıldığında içerik görünür */
+  padding: 15px; /* Açıldığında padding eklenir */
+}
+
+/* Açıkken Artı İşareti Eksiye Dönsün */
+.accordion input[type="radio"]:checked + label::after {
+  transform: rotate(135deg); /* Artı işareti döner */
+}
+/* Footer Section */
+.footer {
+  padding: 50px 15% 10px;
+  border-top: 6px solid #333;
+  color: #777;
+}
+.footer h2 {
+  font-size: 18px;
+  font-weight: 400;
+  margin-bottom: 30px;
+}
+.footer .col {
+  flex-basis: 25%;
+  flex-grow: 1;
+  margin-bottom: 20px;
+}
+.footer .col a {
+  display: block;
+  text-decoration: underline;
+  color: #777;
+  font-size: 14px;
+  margin-bottom: 10px;
+}
+.footer .row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  padding: 10px 0;
+}
+.copyright-txt {
+  font-size: 14px;
+  margin-top: 30px;
+  margin-bottom: 60px;
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+  .header-content h1 {
+    font-size: 50px;
+    line-height: 60px;
+  }
+
+  .header-content h3 {
+    font-size: 18px;
+  }
+
+  .signup input {
+    font-size: 14px;
+    padding: 12px;
+  }
+
+  .signup button {
+    font-size: 22px;
+    padding: 12px;
+  }
+
+  .trend {
+    flex: 0 0 calc(100% / 4);
+  }
+
+  .more-reasons .reason {
+    flex-basis: 45%;
+  }
+
+  .footer .col {
+    flex-basis: 45%;
+  }
+}
+
+@media (max-width: 768px) {
+  nav {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .langueage-btn {
+    padding: 5px 8px;
+    font-size: 12px;
+  }
+
+  .header-content h1 {
+    font-size: 40px;
+    line-height: 50px;
+  }
+
+  .header-content h3 {
+    font-size: 16px;
+  }
+
+  .signup {
+    flex-direction: column;
+  }
+
+  .signup input,
+  .signup button {
+    flex: 1;
+    font-size: 16px;
+    margin: 5px 0;
+  }
+
+  .trend {
+    flex: 0 0 calc(100% / 3);
+  }
+
+  .more-reasons .reason {
+    flex-basis: 100%;
+  }
+
+  .footer .col {
+    flex-basis: 100%;
+    text-align: center;
+  }
+}
+
+@media (max-width: 480px) {
+  .header-content h1 {
+    font-size: 30px;
+    line-height: 40px;
+  }
+
+  .header-content h3 {
+    font-size: 14px;
+  }
+
+  .signup input,
+  .signup button {
+    font-size: 14px;
+    padding: 10px;
+  }
+
+  .trend {
+    flex: 0 0 calc(100% / 2);
+  }
+
+  .slider-btn {
+    font-size: 18px;
+    padding: 8px;
+  }
+
+  .more-reasons h2 {
+    font-size: 24px;
+  }
+
+  .more-reasons .reason {
+    padding: 10px;
+  }
+
+  .faq h2 {
+    font-size: 28px;
+  }
+
+  .accordion li label {
+    font-size: 20px;
+    padding: 20px;
+  }
+
+  .accordion .content {
+    padding: 20px 10px;
+  }
+
+  .footer {
+    padding: 20px 10%;
+  }
+
+  .footer .col {
+    flex-basis: 100%;
+    text-align: left;
+  }
+
+  .copyright-txt {
+    font-size: 12px;
+    margin-bottom: 30px;
+  }
+}
+/* Media Queries ile Responsive Düzenleme */
+/* Media Queries - Responsive */
+@media (max-width: 1024px) {
+  .accordion li label {
+    font-size: 16px;
+    padding: 12px;
+  }
+
+  .accordion .content {
+    font-size: 14px;
+    padding: 12px;
+    max-height: 0; /* Düşük çözünürlükte varsayılan olarak kapalı */
+    overflow: hidden; /* Görünen içerik tamamen gizlenir */
+  }
+
+  label::after {
+    font-size: 24px;
+    right: 12px;
+  }
+}
+
+@media (max-width: 768px) {
+  .accordion li label {
+    font-size: 14px;
+    padding: 10px;
+  }
+
+  .accordion .content {
+    font-size: 12px;
+    padding: 10px;
+    max-height: 0; /* Düşük çözünürlükte içerik varsayılan olarak gizli */
+    overflow: hidden;
+  }
+
+  label::after {
+    font-size: 20px;
+    right: 10px;
+  }
+}
+
+@media (max-width: 480px) {
+  .accordion li label {
+    font-size: 12px;
+    padding: 8px;
+  }
+
+  .accordion .content {
+    font-size: 12px;
+    padding: 8px;
+    max-height: 0; /* Mobil çözünürlüklerde her şey kapalı */
+    overflow: hidden;
+  }
+
+  label::after {
+    font-size: 18px; /* Küçük ekranlarda artı işareti küçültüldü */
+    right: 8px;
+  }
+}
